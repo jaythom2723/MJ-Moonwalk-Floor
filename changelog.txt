@@ -1,0 +1,29 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.1.1
+Date: 8.31.2025
+  Bugfixes:
+    - Moonwalk Floor actually gives you moonwalk floor as opposed to Refined Concrete
+---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 8.17.2025
+  Changes:
+    - Changed the thumbnail so that it actually fits inside of the thumbnail box
+    - Removed the unused thumbnail to save on space
+  Features:
+    - Added a HEE HEE sound effect
+    - Added an enable/disable setting for the sound effect
+    - Added a setting to control the sound effect's volume
+  Credit:
+    - Thanks (SGZ-Creations, @sgamez) for giving me the idea to make this + suggesting a sound effect be added for the HEE HEEs
+    - Thanks (@rayfinkle2538) for searching for the HEE HEE sound effect
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 8.17.2025
+  Changes:
+    - Added a thumbnail for the mod
+  Features:
+    - Added a moonwalk floor that will reverse or stop the player's movement
+    - Added a moonwalk speed setting that controls how fast the player moonwalks on the moonwalk floor
+    - Added the ability for the player to shut off "HEE HEE" messages whenever someone is moonwalking
+  Credit:
+    - Thanks (SGZ-Creations, @sgamez) for giving me the idea to make this

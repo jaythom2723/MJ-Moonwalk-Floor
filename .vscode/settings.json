@@ -1,0 +1,12 @@
+{
+    "factorio.versions": [
+        {
+            "name": "f",
+            "factorioPath": "f:\\SteamLibrary\\steamapps\\common\\Factorio\\bin\\x64\\factorio.exe"
+        }
+    ],
+    "Lua.workspace.userThirdParty": [
+        "c:\\Users\\pengu\\AppData\\Roaming\\Code\\User\\workspaceStorage\\f9bf75b14a54e54109661b388959d555\\justarandomgeek.factoriomod-debug\\sumneko-3rd"
+    ],
+    "Lua.workspace.checkThirdParty": "ApplyInMemory"
+}
